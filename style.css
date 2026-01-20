@@ -1,0 +1,136 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    margin: 0 18%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.95);
+}
+
+.image-container {
+    position: relative;
+    flex: 1 0 35%;
+    background-image: url("assets/halie-west-25xggax4bSA-unsplash.jpg");
+    background-position: center;
+    background-size: cover;
+}
+
+.form-container {
+    flex: 1 0 60%;
+    background-color: white;
+}
+
+#logo {
+    position: absolute;
+    top: 22%;
+    width: 100%;
+    font-family: "Norse Bold";
+    color: white;
+    font-size: 5rem;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    gap: 8px;
+    background-color: rgb(0 0 0 / 0.5);
+    padding: 10px 0;
+}
+
+#credit {
+    position: absolute;
+    bottom: 5px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 0.8rem;
+}
+
+#credit a {
+    color: white;
+}
+
+.upper {
+    height: calc(22% + 120px);
+    padding: 2rem;
+
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.upper .top {
+    padding-top: 5rem;
+    padding-right: 3rem;
+    padding-bottom: 2rem;
+}
+
+.middle {
+    height: calc(100vh - 52% - 120px);
+    padding: 1rem 2rem;
+    font-size: 1.5rem;
+    color: rgb(71, 70, 70);
+    position: relative;
+    box-shadow: 0 2px 6px rgb(0 0 0 / 0.2);
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    margin-top: 2rem;
+}
+
+form div {
+    flex-basis: 35%;
+    font-size: 0.8rem;
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    border: solid #E5E7EB 1px;
+    border-radius: 5px;
+    padding: 0.4rem;
+}
+
+input:focus {
+    outline: none;
+    border: solid rgb(75, 111, 233) 2px;
+}
+
+input:invalid {
+    border: solid rgb(221, 54, 54) 2px;
+}
+
+.lower {
+    height: 30%;
+    padding: 2rem;
+}
+
+.lower button {
+    background: #596D48;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    padding: 0.6rem 2.8rem;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+
+.lower button:hover {
+    background: #404e34;
+}
+
+.lower button:active {
+    border: solid #596D48 1px;
+    color: #596D48;
+    background: white;
+}
+
+.lower a {
+    color: #596D48;
+    text-decoration: none;
+}
